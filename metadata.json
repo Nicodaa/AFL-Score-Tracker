@@ -1,0 +1,6 @@
+{
+  "name": "AFL Score Tracker",
+  "description": "An AFL score tracking application supporting team selections, interactive goal/behind counters with historical logs, and a dynamic scoreline table.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
